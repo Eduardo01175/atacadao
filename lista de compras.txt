@@ -1,0 +1,17 @@
+arroz(5kg)
+feijão(2kg)
+macarrão(3 pacotes)
+óleo
+sal 
+açúcar
+café
+pao
+leite
+frango
+carne 
+ovos
+cenoura 
+banana
+batata
+alface
+laranja
